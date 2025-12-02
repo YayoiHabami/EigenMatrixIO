@@ -1,0 +1,13 @@
+.vscode/
+
+# Ignore build artifacts
+build/
+
+# Ignore Python cache files
+py313/
+__pycache__/
+
+# Ignore temporary files
+*.bin
+!tests/data/*.bin
+testdb/
